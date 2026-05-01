@@ -1,0 +1,233 @@
+[
+  {
+    "package": "vue",
+    "version": "3.5.33",
+    "published": "2026-04-22T07:21:12.258Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "4947-4967",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vue/v/3.5.33",
+    "project": "frontend"
+  },
+  {
+    "package": "@vue/compiler-sfc",
+    "version": "3.5.33",
+    "published": "2026-04-22T07:20:47.147Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "1087-1103",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@vue/compiler-sfc/v/3.5.33",
+    "project": "frontend"
+  },
+  {
+    "package": "vue-router",
+    "version": "5.0.6",
+    "published": "2026-04-22T10:19:54.500Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "5027-5071",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vue-router/v/5.0.6",
+    "project": "frontend"
+  },
+  {
+    "package": "@vueuse/core",
+    "version": "14.3.0",
+    "published": "2026-05-01T01:51:32.081Z",
+    "age_days": -1,
+    "in_window": true,
+    "lock_lines": "1293-1309",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@vueuse/core/v/14.3.0",
+    "project": "frontend"
+  },
+  {
+    "package": "vue-i18n",
+    "version": "11.4.0",
+    "published": "2026-04-24T04:21:22.264Z",
+    "age_days": 6,
+    "in_window": true,
+    "lock_lines": "5000-5020",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vue-i18n/v/11.4.0",
+    "project": "frontend"
+  },
+  {
+    "package": "vue-tsc",
+    "version": "3.2.7",
+    "published": "2026-04-19T09:57:19.443Z",
+    "age_days": 11,
+    "in_window": true,
+    "lock_lines": "5145-5161",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vue-tsc/v/3.2.7",
+    "project": "frontend"
+  },
+  {
+    "package": "@vue/test-utils",
+    "version": "2.4.10",
+    "published": "2026-04-30T11:09:10.001Z",
+    "age_days": 0,
+    "in_window": true,
+    "lock_lines": "1272-1292",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@vue/test-utils/v/2.4.10",
+    "project": "frontend"
+  },
+  {
+    "package": "vite",
+    "version": "8.0.10",
+    "published": "2026-04-23T05:19:36.436Z",
+    "age_days": 7,
+    "in_window": true,
+    "lock_lines": "4698-4775",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vite/v/8.0.10",
+    "project": "frontend"
+  },
+  {
+    "package": "vitest",
+    "version": "4.1.5",
+    "published": "2026-04-21T11:04:03.117Z",
+    "age_days": 9,
+    "in_window": true,
+    "lock_lines": "4837-4926",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/vitest/v/4.1.5",
+    "project": "frontend"
+  },
+  {
+    "package": "eslint",
+    "version": "10.3.0",
+    "published": "2026-05-01T15:39:41.045Z",
+    "age_days": -1,
+    "in_window": true,
+    "lock_lines": "2089-2144",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/eslint/v/10.3.0",
+    "project": "frontend"
+  },
+  {
+    "package": "axios",
+    "version": "1.15.2",
+    "published": "2026-04-21T17:53:03.731Z",
+    "age_days": 9,
+    "in_window": true,
+    "lock_lines": "1527-1537",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/axios/v/1.15.2",
+    "project": "frontend"
+  },
+  {
+    "package": "nanoid",
+    "version": "5.1.11",
+    "published": "2026-04-30T22:06:42.984Z",
+    "age_days": 0,
+    "in_window": true,
+    "lock_lines": "3417-3434",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/nanoid/v/5.1.11",
+    "project": "frontend"
+  },
+  {
+    "package": "eslint-plugin-vue",
+    "version": "10.9.0",
+    "published": "2026-04-21T23:42:18.062Z",
+    "age_days": 9,
+    "in_window": true,
+    "lock_lines": "2145-2176",
+    "lock_path": "frontend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/eslint-plugin-vue/v/10.9.0",
+    "project": "frontend"
+  },
+  {
+    "package": "hono",
+    "version": "4.12.16",
+    "published": "2026-04-30T09:10:36.576Z",
+    "age_days": 0,
+    "in_window": true,
+    "lock_lines": "1621-1629",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/hono/v/4.12.16",
+    "project": "backend"
+  },
+  {
+    "package": "@hono/node-server",
+    "version": "2.0.1",
+    "published": "2026-04-30T08:51:26.973Z",
+    "age_days": 0,
+    "in_window": true,
+    "lock_lines": "477-488",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@hono/node-server/v/2.0.1",
+    "project": "backend"
+  },
+  {
+    "package": "prisma",
+    "version": "7.8.0",
+    "published": "2026-04-22T14:16:58.268Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "2092-2125",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/prisma/v/7.8.0",
+    "project": "backend"
+  },
+  {
+    "package": "@prisma/client",
+    "version": "7.8.0",
+    "published": "2026-04-22T14:16:21.011Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "506-529",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@prisma/client/v/7.8.0",
+    "project": "backend"
+  },
+  {
+    "package": "@prisma/adapter-better-sqlite3",
+    "version": "7.8.0",
+    "published": "2026-04-22T14:05:54.176Z",
+    "age_days": 8,
+    "in_window": true,
+    "lock_lines": "496-505",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/@prisma/adapter-better-sqlite3/v/7.8.0",
+    "project": "backend"
+  },
+  {
+    "package": "zod",
+    "version": "4.4.1",
+    "published": "2026-04-29T23:13:08.282Z",
+    "age_days": 1,
+    "in_window": true,
+    "lock_lines": "2718-2726",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/zod/v/4.4.1",
+    "project": "backend"
+  },
+  {
+    "package": "nodemailer",
+    "version": "8.0.7",
+    "published": "2026-04-27T10:23:59.416Z",
+    "age_days": 3,
+    "in_window": true,
+    "lock_lines": "1919-1927",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/nodemailer/v/8.0.7",
+    "project": "backend"
+  },
+  {
+    "package": "uuid",
+    "version": "14.0.0",
+    "published": "2026-04-19T15:15:42.302Z",
+    "age_days": 11,
+    "in_window": true,
+    "lock_lines": "2657-2669",
+    "lock_path": "backend/package-lock.json",
+    "npm_url": "https://www.npmjs.com/package/uuid/v/14.0.0",
+    "project": "backend"
+  }
+]

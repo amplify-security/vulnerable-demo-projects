@@ -1,0 +1,46 @@
+{
+  "name": "realistic-juice-shop-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit",
+    "db:migrate": "prisma migrate dev --name init",
+    "db:generate": "prisma generate",
+    "db:seed": "tsx prisma/seed.ts"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.0.1",
+    "@prisma/adapter-better-sqlite3": "7.8.0",
+    "@prisma/client": "7.8.0",
+    "bcryptjs": "2.4.3",
+    "better-sqlite3": "12.9.0",
+    "dotenv": "16.4.5",
+    "hono": "4.12.16",
+    "jsonwebtoken": "9.0.2",
+    "nodemailer": "8.0.7",
+    "pino": "9.5.0",
+    "pino-pretty": "11.3.0",
+    "uuid": "14.0.0",
+    "zod": "4.4.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "2.4.6",
+    "@types/jsonwebtoken": "9.0.7",
+    "@types/node": "22.19.17",
+    "@types/nodemailer": "6.4.17",
+    "@types/uuid": "10.0.0",
+    "prisma": "7.8.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}
